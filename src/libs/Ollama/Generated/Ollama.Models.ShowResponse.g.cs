@@ -1,4 +1,6 @@
 
+#pragma warning disable CS0618 // Type or member is obsolete
+
 #nullable enable
 
 namespace Ollama
@@ -21,10 +23,17 @@ namespace Ollama
         public string? Parameters { get; set; }
 
         /// <summary>
-        /// The license of the model
+        /// All license text for the model, with multiple licenses joined by newlines. Use `licenses` instead.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("license")]
+        [global::System.Obsolete("This property marked as deprecated.")]
         public string? License { get; set; }
+
+        /// <summary>
+        /// One entry per license layer, in manifest order (for example, a base model and a draft model from different publishers)
+        /// </summary>
+        [global::System.Text.Json.Serialization.JsonPropertyName("licenses")]
+        public global::System.Collections.Generic.IList<string>? Licenses { get; set; }
 
         /// <summary>
         /// Last modified timestamp in ISO 8601 format
@@ -89,8 +98,8 @@ namespace Ollama
         /// <param name="parameters">
         /// Model parameter settings serialized as text
         /// </param>
-        /// <param name="license">
-        /// The license of the model
+        /// <param name="licenses">
+        /// One entry per license layer, in manifest order (for example, a base model and a draft model from different publishers)
         /// </param>
         /// <param name="modifiedAt">
         /// Last modified timestamp in ISO 8601 format
@@ -122,7 +131,7 @@ namespace Ollama
         public ShowResponse(
             global::Ollama.Thinking? thinking,
             string? parameters,
-            string? license,
+            global::System.Collections.Generic.IList<string>? licenses,
             string? modifiedAt,
             object? details,
             string? template,
@@ -134,7 +143,7 @@ namespace Ollama
         {
             this.Thinking = thinking;
             this.Parameters = parameters;
-            this.License = license;
+            this.Licenses = licenses;
             this.ModifiedAt = modifiedAt;
             this.Details = details;
             this.Template = template;
