@@ -12,16 +12,18 @@ namespace Ollama
         /// Title of the fetched page
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("title")]
-        public string? Title { get; set; }
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string Title { get; set; }
 
         /// <summary>
         /// Extracted page content
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("content")]
-        public string? Content { get; set; }
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string Content { get; set; }
 
         /// <summary>
-        /// Links found on the page
+        /// Links found on the page, or null when no links are available.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("links")]
         public global::System.Collections.Generic.IList<string>? Links { get; set; }
@@ -42,18 +44,18 @@ namespace Ollama
         /// Extracted page content
         /// </param>
         /// <param name="links">
-        /// Links found on the page
+        /// Links found on the page, or null when no links are available.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public WebFetchResponse(
-            string? title,
-            string? content,
+            string title,
+            string content,
             global::System.Collections.Generic.IList<string>? links)
         {
-            this.Title = title;
-            this.Content = content;
+            this.Title = title ?? throw new global::System.ArgumentNullException(nameof(title));
+            this.Content = content ?? throw new global::System.ArgumentNullException(nameof(content));
             this.Links = links;
         }
 

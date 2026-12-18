@@ -12,19 +12,22 @@ namespace Ollama
         /// Page title of the result
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("title")]
-        public string? Title { get; set; }
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string Title { get; set; }
 
         /// <summary>
         /// Resolved URL for the result
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("url")]
-        public string? Url { get; set; }
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string Url { get; set; }
 
         /// <summary>
         /// Extracted text content snippet
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("content")]
-        public string? Content { get; set; }
+        [global::System.Text.Json.Serialization.JsonRequired]
+        public required string Content { get; set; }
 
         /// <summary>
         /// Additional properties that are not explicitly defined in the schema
@@ -48,13 +51,13 @@ namespace Ollama
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
 #endif
         public WebSearchResult(
-            string? title,
-            string? url,
-            string? content)
+            string title,
+            string url,
+            string content)
         {
-            this.Title = title;
-            this.Url = url;
-            this.Content = content;
+            this.Title = title ?? throw new global::System.ArgumentNullException(nameof(title));
+            this.Url = url ?? throw new global::System.ArgumentNullException(nameof(url));
+            this.Content = content ?? throw new global::System.ArgumentNullException(nameof(content));
         }
 
         /// <summary>
