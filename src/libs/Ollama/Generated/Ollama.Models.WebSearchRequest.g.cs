@@ -9,15 +9,15 @@ namespace Ollama
     public sealed partial class WebSearchRequest
     {
         /// <summary>
-        /// Search query string
+        /// Non-blank search query.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("query")]
         [global::System.Text.Json.Serialization.JsonRequired]
         public required string Query { get; set; }
 
         /// <summary>
-        /// Maximum number of results to return<br/>
-        /// Default Value: 5
+        /// Maximum number of results to return. Zero uses the default. Values above 10 are capped at 10.<br/>
+        /// Default Value: 3
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("max_results")]
         public int? MaxResults { get; set; }
@@ -32,11 +32,11 @@ namespace Ollama
         /// Initializes a new instance of the <see cref="WebSearchRequest" /> class.
         /// </summary>
         /// <param name="query">
-        /// Search query string
+        /// Non-blank search query.
         /// </param>
         /// <param name="maxResults">
-        /// Maximum number of results to return<br/>
-        /// Default Value: 5
+        /// Maximum number of results to return. Zero uses the default. Values above 10 are capped at 10.<br/>
+        /// Default Value: 3
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

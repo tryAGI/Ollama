@@ -9,7 +9,7 @@ namespace Ollama
     public sealed partial class WebSearchResponse
     {
         /// <summary>
-        /// Array of matching search results
+        /// Matching search results, or null when there are no matches.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("results")]
         public global::System.Collections.Generic.IList<global::Ollama.WebSearchResult>? Results { get; set; }
@@ -24,7 +24,7 @@ namespace Ollama
         /// Initializes a new instance of the <see cref="WebSearchResponse" /> class.
         /// </summary>
         /// <param name="results">
-        /// Array of matching search results
+        /// Matching search results, or null when there are no matches.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]

@@ -1,0 +1,53 @@
+#nullable enable
+
+namespace Ollama.JsonConverters
+{
+    /// <inheritdoc />
+    public sealed class OpenAISpeechRequestResponseFormatJsonConverter : global::System.Text.Json.Serialization.JsonConverter<global::Ollama.OpenAISpeechRequestResponseFormat>
+    {
+        /// <inheritdoc />
+        public override global::Ollama.OpenAISpeechRequestResponseFormat Read(
+            ref global::System.Text.Json.Utf8JsonReader reader,
+            global::System.Type typeToConvert,
+            global::System.Text.Json.JsonSerializerOptions options)
+        {
+            switch (reader.TokenType)
+            {
+                case global::System.Text.Json.JsonTokenType.String:
+                {
+                    var stringValue = reader.GetString();
+                    if (stringValue != null)
+                    {
+                        return global::Ollama.OpenAISpeechRequestResponseFormatExtensions.ToEnum(stringValue) ?? default;
+                    }
+
+                    break;
+                }
+                case global::System.Text.Json.JsonTokenType.Number:
+                {
+                    var numValue = reader.GetInt32();
+                    return (global::Ollama.OpenAISpeechRequestResponseFormat)numValue;
+                }
+                case global::System.Text.Json.JsonTokenType.Null:
+                {
+                    return default(global::Ollama.OpenAISpeechRequestResponseFormat);
+                }
+                default:
+                    throw new global::System.ArgumentOutOfRangeException(nameof(reader));
+            }
+
+            return default;
+        }
+
+        /// <inheritdoc />
+        public override void Write(
+            global::System.Text.Json.Utf8JsonWriter writer,
+            global::Ollama.OpenAISpeechRequestResponseFormat value,
+            global::System.Text.Json.JsonSerializerOptions options)
+        {
+            writer = writer ?? throw new global::System.ArgumentNullException(nameof(writer));
+
+            writer.WriteStringValue(global::Ollama.OpenAISpeechRequestResponseFormatExtensions.ToValueString(value));
+        }
+    }
+}

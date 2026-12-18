@@ -9,7 +9,7 @@ namespace Ollama
     public sealed partial class WebFetchRequest
     {
         /// <summary>
-        /// The URL to fetch
+        /// The web URL or domain to fetch.
         /// </summary>
         [global::System.Text.Json.Serialization.JsonPropertyName("url")]
         [global::System.Text.Json.Serialization.JsonRequired]
@@ -25,7 +25,7 @@ namespace Ollama
         /// Initializes a new instance of the <see cref="WebFetchRequest" /> class.
         /// </summary>
         /// <param name="url">
-        /// The URL to fetch
+        /// The web URL or domain to fetch.
         /// </param>
 #if NET7_0_OR_GREATER
         [global::System.Diagnostics.CodeAnalysis.SetsRequiredMembers]
