@@ -6,7 +6,7 @@ namespace Ollama
     {
         /// <summary>
         /// Cloud usage<br/>
-        /// Usage statistics for cloud inference, web search, and web fetch.
+        /// Usage statistics for cloud inference, web search, and web fetch
         /// </summary>
         /// <param name="range">
         /// Default Value: 7d
@@ -26,7 +26,7 @@ namespace Ollama
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Cloud usage<br/>
-        /// Usage statistics for cloud inference, web search, and web fetch.
+        /// Usage statistics for cloud inference, web search, and web fetch
         /// </summary>
         /// <param name="range">
         /// Default Value: 7d

@@ -6,7 +6,7 @@ namespace Ollama
     {
         /// <summary>
         /// Get version<br/>
-        /// Retrieve the version of the Ollama
+        /// Get the version of the local Ollama server
         /// </summary>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -19,7 +19,7 @@ namespace Ollama
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Get version<br/>
-        /// Retrieve the version of the Ollama
+        /// Get the version of the local Ollama server
         /// </summary>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>

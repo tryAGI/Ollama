@@ -31,7 +31,7 @@ namespace Ollama
 
         /// <summary>
         /// Generate OpenAI-compatible embeddings<br/>
-        /// Generate embeddings from text with a local Ollama server.
+        /// Generate embeddings from text with a local Ollama server
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -59,7 +59,7 @@ namespace Ollama
         }
         /// <summary>
         /// Generate OpenAI-compatible embeddings<br/>
-        /// Generate embeddings from text with a local Ollama server.
+        /// Generate embeddings from text with a local Ollama server
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -486,7 +486,7 @@ namespace Ollama
         }
         /// <summary>
         /// Generate OpenAI-compatible embeddings<br/>
-        /// Generate embeddings from text with a local Ollama server.
+        /// Generate embeddings from text with a local Ollama server
         /// </summary>
         /// <param name="model">
         /// Name of a local embedding model.

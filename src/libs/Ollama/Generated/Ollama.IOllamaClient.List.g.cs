@@ -6,7 +6,7 @@ namespace Ollama
     {
         /// <summary>
         /// List models<br/>
-        /// Fetch a list of models and their details
+        /// List models installed on the local server or available in Ollama Cloud
         /// </summary>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -19,7 +19,7 @@ namespace Ollama
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// List models<br/>
-        /// Fetch a list of models and their details
+        /// List models installed on the local server or available in Ollama Cloud
         /// </summary>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>

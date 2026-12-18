@@ -30,7 +30,8 @@ namespace Ollama
             ref string content);
 
         /// <summary>
-        /// Push a model
+        /// Push a model<br/>
+        /// Upload a local model to a registry
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -57,7 +58,8 @@ namespace Ollama
             return __response.Body;
         }
         /// <summary>
-        /// Push a model
+        /// Push a model<br/>
+        /// Upload a local model to a registry
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -419,7 +421,8 @@ namespace Ollama
             }
         }
         /// <summary>
-        /// Push a model
+        /// Push a model<br/>
+        /// Upload a local model to a registry
         /// </summary>
         /// <param name="model">
         /// Name of the model to publish

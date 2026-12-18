@@ -6,7 +6,7 @@ namespace Ollama
     {
         /// <summary>
         /// Create a message<br/>
-        /// Generate a message with the Anthropic-compatible API.
+        /// Generate a message with the Anthropic-compatible API
         /// </summary>
         /// <param name="anthropicVersion"></param>
         /// <param name="request"></param>
@@ -36,7 +36,7 @@ namespace Ollama
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Create a message<br/>
-        /// Generate a message with the Anthropic-compatible API.
+        /// Generate a message with the Anthropic-compatible API
         /// </summary>
         /// <param name="anthropicVersion"></param>
         /// <param name="request"></param>
@@ -66,7 +66,7 @@ namespace Ollama
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Create a message<br/>
-        /// Generate a message with the Anthropic-compatible API.
+        /// Generate a message with the Anthropic-compatible API
         /// </summary>
         /// <param name="anthropicVersion"></param>
         /// <param name="model">

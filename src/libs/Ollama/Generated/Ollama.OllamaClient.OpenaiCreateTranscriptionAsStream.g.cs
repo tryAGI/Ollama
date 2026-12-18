@@ -26,7 +26,7 @@ namespace Ollama
 
         /// <summary>
         /// Transcribe audio<br/>
-        /// Transcribe a WAV recording in its original language.
+        /// Transcribe a WAV recording in its original language
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -557,7 +557,7 @@ namespace Ollama
         }
         /// <summary>
         /// Transcribe audio<br/>
-        /// Transcribe a WAV recording in its original language.
+        /// Transcribe a WAV recording in its original language
         /// </summary>
         /// <param name="model">
         /// Model that supports audio input.<br/>
@@ -623,7 +623,7 @@ namespace Ollama
 
         /// <summary>
         /// Transcribe audio<br/>
-        /// Transcribe a WAV recording in its original language.
+        /// Transcribe a WAV recording in its original language
         /// </summary>
         /// <param name="model">
         /// Model that supports audio input.<br/>

@@ -26,7 +26,7 @@ namespace Ollama
 
         /// <summary>
         /// Generate a chat message<br/>
-        /// Generate the next chat message in a conversation between a user and an assistant.
+        /// Generate the next chat message in a conversation between a user and an assistant
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -383,7 +383,7 @@ namespace Ollama
         }
         /// <summary>
         /// Generate a chat message<br/>
-        /// Generate the next chat message in a conversation between a user and an assistant.
+        /// Generate the next chat message in a conversation between a user and an assistant
         /// </summary>
         /// <param name="model">
         /// Model name

@@ -31,7 +31,7 @@ namespace Ollama
 
         /// <summary>
         /// Translate audio<br/>
-        /// Translate a WAV recording.
+        /// Translate a WAV recording
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -60,7 +60,7 @@ namespace Ollama
         }
         /// <summary>
         /// Translate audio<br/>
-        /// Translate a WAV recording.
+        /// Translate a WAV recording
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -522,7 +522,7 @@ namespace Ollama
         }
         /// <summary>
         /// Translate audio<br/>
-        /// Translate a WAV recording.
+        /// Translate a WAV recording
         /// </summary>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>

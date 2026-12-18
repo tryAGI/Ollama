@@ -30,7 +30,8 @@ namespace Ollama
             ref string content);
 
         /// <summary>
-        /// Show model details
+        /// Show model details<br/>
+        /// Get a model's configuration, capabilities, and metadata
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -57,7 +58,8 @@ namespace Ollama
             return __response.Body;
         }
         /// <summary>
-        /// Show model details
+        /// Show model details<br/>
+        /// Get a model's configuration, capabilities, and metadata
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -409,7 +411,8 @@ namespace Ollama
             }
         }
         /// <summary>
-        /// Show model details
+        /// Show model details<br/>
+        /// Get a model's configuration, capabilities, and metadata
         /// </summary>
         /// <param name="model">
         /// Model name to show

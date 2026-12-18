@@ -5,7 +5,8 @@ namespace Ollama
     public partial interface IOllamaClient
     {
         /// <summary>
-        /// Create a model
+        /// Create a model<br/>
+        /// Create a custom model from an existing model or uploaded files
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -24,7 +25,8 @@ namespace Ollama
             global::Ollama.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Create a model
+        /// Create a model<br/>
+        /// Create a custom model from an existing model or uploaded files
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -43,7 +45,8 @@ namespace Ollama
             global::Ollama.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Create a model
+        /// Create a model<br/>
+        /// Create a custom model from an existing model or uploaded files
         /// </summary>
         /// <param name="model">
         /// Name for the model to create

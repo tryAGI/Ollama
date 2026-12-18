@@ -5,7 +5,8 @@ namespace Ollama
     public partial interface IOllamaClient
     {
         /// <summary>
-        /// Show model details
+        /// Show model details<br/>
+        /// Get a model's configuration, capabilities, and metadata
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -22,7 +23,8 @@ namespace Ollama
             global::Ollama.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Show model details
+        /// Show model details<br/>
+        /// Get a model's configuration, capabilities, and metadata
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -39,7 +41,8 @@ namespace Ollama
             global::Ollama.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Show model details
+        /// Show model details<br/>
+        /// Get a model's configuration, capabilities, and metadata
         /// </summary>
         /// <param name="model">
         /// Model name to show

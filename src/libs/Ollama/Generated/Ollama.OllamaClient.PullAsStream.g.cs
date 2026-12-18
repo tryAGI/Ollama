@@ -25,7 +25,8 @@ namespace Ollama
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
 
         /// <summary>
-        /// Pull a model
+        /// Pull a model<br/>
+        /// Download or update a model on the local server
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -368,7 +369,8 @@ namespace Ollama
             }
         }
         /// <summary>
-        /// Pull a model
+        /// Pull a model<br/>
+        /// Download or update a model on the local server
         /// </summary>
         /// <param name="model">
         /// Name of the model to download
