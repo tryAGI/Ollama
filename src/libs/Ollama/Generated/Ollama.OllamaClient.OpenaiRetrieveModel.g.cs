@@ -36,7 +36,7 @@ namespace Ollama
 
         /// <summary>
         /// Retrieve an OpenAI-compatible model<br/>
-        /// Get metadata for one model.
+        /// Get metadata for one model
         /// </summary>
         /// <param name="model"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -60,7 +60,7 @@ namespace Ollama
         }
         /// <summary>
         /// Retrieve an OpenAI-compatible model<br/>
-        /// Get metadata for one model.
+        /// Get metadata for one model
         /// </summary>
         /// <param name="model"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>

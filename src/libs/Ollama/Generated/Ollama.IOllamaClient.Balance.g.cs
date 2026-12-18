@@ -6,7 +6,7 @@ namespace Ollama
     {
         /// <summary>
         /// Balance<br/>
-        /// Check your remaining usage credits.
+        /// Check your remaining usage credits
         /// </summary>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>
@@ -16,7 +16,7 @@ namespace Ollama
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Balance<br/>
-        /// Check your remaining usage credits.
+        /// Check your remaining usage credits
         /// </summary>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
         /// <param name="cancellationToken">The token to cancel the operation with</param>

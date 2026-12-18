@@ -25,7 +25,8 @@ namespace Ollama
             global::System.Net.Http.HttpResponseMessage httpResponseMessage);
 
         /// <summary>
-        /// Create a model
+        /// Create a model<br/>
+        /// Create a custom model from an existing model or uploaded files
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -383,7 +384,8 @@ namespace Ollama
             }
         }
         /// <summary>
-        /// Create a model
+        /// Create a model<br/>
+        /// Create a custom model from an existing model or uploaded files
         /// </summary>
         /// <param name="model">
         /// Name for the model to create

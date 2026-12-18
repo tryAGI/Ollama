@@ -31,7 +31,7 @@ namespace Ollama
 
         /// <summary>
         /// Generate speech<br/>
-        /// Turn text into speech with a [local speech model](/capabilities/speech).
+        /// Turn text into speech with a [local speech model](/capabilities/speech)
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -60,7 +60,7 @@ namespace Ollama
         }
         /// <summary>
         /// Generate speech<br/>
-        /// Turn text into speech with a [local speech model](/capabilities/speech).
+        /// Turn text into speech with a [local speech model](/capabilities/speech)
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -447,7 +447,7 @@ namespace Ollama
         }
         /// <summary>
         /// Generate speech<br/>
-        /// Turn text into speech with a [local speech model](/capabilities/speech).
+        /// Turn text into speech with a [local speech model](/capabilities/speech)
         /// </summary>
         /// <param name="request"></param>
         /// <returns>The response metadata and an unbuffered body stream. The caller must dispose Body to release the HTTP response.</returns>
@@ -839,7 +839,7 @@ namespace Ollama
         }
         /// <summary>
         /// Generate speech<br/>
-        /// Turn text into speech with a [local speech model](/capabilities/speech).
+        /// Turn text into speech with a [local speech model](/capabilities/speech)
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -1259,7 +1259,7 @@ namespace Ollama
         }
         /// <summary>
         /// Generate speech<br/>
-        /// Turn text into speech with a [local speech model](/capabilities/speech).
+        /// Turn text into speech with a [local speech model](/capabilities/speech)
         /// </summary>
         /// <param name="model">
         /// Name of an installed model that supports speech generation.

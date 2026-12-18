@@ -30,7 +30,8 @@ namespace Ollama
             ref string content);
 
         /// <summary>
-        /// Copy a model
+        /// Copy a model<br/>
+        /// Copy a local model to a new name
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -58,7 +59,8 @@ namespace Ollama
             return __response.Body;
         }
         /// <summary>
-        /// Copy a model
+        /// Copy a model<br/>
+        /// Copy a local model to a new name
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -485,7 +487,8 @@ namespace Ollama
             }
         }
         /// <summary>
-        /// Copy a model
+        /// Copy a model<br/>
+        /// Copy a local model to a new name
         /// </summary>
         /// <param name="source">
         /// Existing model name to copy from

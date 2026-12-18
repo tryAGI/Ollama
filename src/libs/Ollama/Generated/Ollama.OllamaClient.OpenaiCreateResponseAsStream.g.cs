@@ -60,7 +60,7 @@ namespace Ollama
 
         /// <summary>
         /// Create a response<br/>
-        /// Generate a response from text or input items.
+        /// Generate a response from text or input items
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -505,7 +505,7 @@ namespace Ollama
         }
         /// <summary>
         /// Create a response<br/>
-        /// Generate a response from text or input items.
+        /// Generate a response from text or input items
         /// </summary>
         /// <param name="model">
         /// Name of the model to use for the response.

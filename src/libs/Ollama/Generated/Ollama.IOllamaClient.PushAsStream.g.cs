@@ -5,7 +5,8 @@ namespace Ollama
     public partial interface IOllamaClient
     {
         /// <summary>
-        /// Push a model
+        /// Push a model<br/>
+        /// Upload a local model to a registry
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -22,7 +23,8 @@ namespace Ollama
             global::Ollama.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Push a model
+        /// Push a model<br/>
+        /// Upload a local model to a registry
         /// </summary>
         /// <param name="model">
         /// Name of the model to publish

@@ -6,7 +6,7 @@ namespace Ollama
     {
         /// <summary>
         /// Search the web<br/>
-        /// Search the web for relevant pages and snippets.
+        /// Search the web for relevant pages and snippets
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -28,7 +28,7 @@ namespace Ollama
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Search the web<br/>
-        /// Search the web for relevant pages and snippets.
+        /// Search the web for relevant pages and snippets
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -50,7 +50,7 @@ namespace Ollama
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
         /// Search the web<br/>
-        /// Search the web for relevant pages and snippets.
+        /// Search the web for relevant pages and snippets
         /// </summary>
         /// <param name="query">
         /// Non-blank search query.

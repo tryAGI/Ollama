@@ -51,7 +51,7 @@ namespace Ollama
 
         /// <summary>
         /// Fetch a web page<br/>
-        /// Retrieve the content and links from a web page.
+        /// Retrieve the content and links from a web page
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -82,7 +82,7 @@ namespace Ollama
         }
         /// <summary>
         /// Fetch a web page<br/>
-        /// Retrieve the content and links from a web page.
+        /// Retrieve the content and links from a web page
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -500,7 +500,7 @@ namespace Ollama
         }
         /// <summary>
         /// Fetch a web page<br/>
-        /// Retrieve the content and links from a web page.
+        /// Retrieve the content and links from a web page
         /// </summary>
         /// <param name="url">
         /// The web URL or domain to fetch.

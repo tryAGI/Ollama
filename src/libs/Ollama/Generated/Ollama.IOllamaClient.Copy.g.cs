@@ -5,7 +5,8 @@ namespace Ollama
     public partial interface IOllamaClient
     {
         /// <summary>
-        /// Copy a model
+        /// Copy a model<br/>
+        /// Copy a local model to a new name
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -23,7 +24,8 @@ namespace Ollama
             global::Ollama.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Copy a model
+        /// Copy a model<br/>
+        /// Copy a local model to a new name
         /// </summary>
         /// <param name="request"></param>
         /// <param name="requestOptions">Per-request overrides such as headers, query parameters, timeout, retries, and response buffering.</param>
@@ -41,7 +43,8 @@ namespace Ollama
             global::Ollama.AutoSDKRequestOptions? requestOptions = default,
             global::System.Threading.CancellationToken cancellationToken = default);
         /// <summary>
-        /// Copy a model
+        /// Copy a model<br/>
+        /// Copy a local model to a new name
         /// </summary>
         /// <param name="source">
         /// Existing model name to copy from
