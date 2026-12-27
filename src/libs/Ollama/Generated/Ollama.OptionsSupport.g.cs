@@ -38,6 +38,27 @@ namespace Ollama
         public bool? ReadResponseAsString { get; set; }
 
         /// <summary>
+        /// Default completion option for generated requests. Set
+        /// <see cref="global::System.Net.Http.HttpCompletionOption.ResponseHeadersRead"/> when response
+        /// headers must be observed (see <see cref="OnResponseHeadersAsync"/>) before a long-lived
+        /// response body arrives; the generated method still reads the body afterwards. A per-request
+        /// value overrides this, and operations that stream or write to a sink keep their headers-first
+        /// default when neither is set.
+        /// </summary>
+        public global::System.Net.Http.HttpCompletionOption? CompletionOption { get; set; }
+
+        /// <summary>
+        /// Invoked for every attempt as soon as its response headers arrive, before the generated
+        /// method reads the body, checks the status for retries, or throws for an error status.
+        /// Pair it with <see cref="CompletionOption"/> set to
+        /// <see cref="global::System.Net.Http.HttpCompletionOption.ResponseHeadersRead"/> so the callback
+        /// runs at header time instead of after the body is buffered. The response is owned by the
+        /// generated method: read headers only, do not dispose it or consume its content. A throwing
+        /// callback aborts the operation and the response is disposed.
+        /// </summary>
+        public global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.CancellationToken, global::System.Threading.Tasks.Task>? OnResponseHeadersAsync { get; set; }
+
+        /// <summary>
         /// Reusable hooks invoked for every generated SDK request.
         /// </summary>
         public global::System.Collections.Generic.List<global::Ollama.IAutoSDKHook> Hooks { get; } =
@@ -337,6 +358,23 @@ namespace Ollama
         public bool? ReadResponseAsString { get; set; }
 
         /// <summary>
+        /// Overrides the completion option for this request when set. Use
+        /// <see cref="global::System.Net.Http.HttpCompletionOption.ResponseHeadersRead"/> together with
+        /// <see cref="OnResponseHeadersAsync"/> to observe response headers before a long-lived body
+        /// arrives; the generated method still reads the body afterwards.
+        /// </summary>
+        public global::System.Net.Http.HttpCompletionOption? CompletionOption { get; set; }
+
+        /// <summary>
+        /// Invoked for every attempt of this request as soon as its response headers arrive, before
+        /// the generated method reads the body, checks the status for retries, or throws for an error
+        /// status; a client-level callback runs after this one. The response is owned by the generated
+        /// method: read headers only, do not dispose it or consume its content. A throwing callback
+        /// aborts the operation and the response is disposed.
+        /// </summary>
+        public global::System.Func<global::System.Net.Http.HttpResponseMessage, global::System.Threading.CancellationToken, global::System.Threading.Tasks.Task>? OnResponseHeadersAsync { get; set; }
+
+        /// <summary>
         /// Optional per-request authorization values. When non-empty, the built-in
         /// <see cref="AutoSDKAuthorizationProviderHook"/> applies these instead of consulting
         /// <see cref="AutoSDKClientOptions.AuthorizationProvider"/> for this request only.
@@ -601,6 +639,33 @@ namespace Ollama
             global::Ollama.AutoSDKHookContext context)
         {
             return InvokeHooksAsync(clientOptions, static (hook, hookContext) => hook.OnAfterErrorAsync(hookContext), context);
+        }
+
+        internal static global::System.Net.Http.HttpCompletionOption GetCompletionOption(
+            global::Ollama.AutoSDKClientOptions clientOptions,
+            global::Ollama.AutoSDKRequestOptions? requestOptions,
+            global::System.Net.Http.HttpCompletionOption fallbackValue)
+        {
+            return requestOptions?.CompletionOption ??
+                   clientOptions.CompletionOption ??
+                   fallbackValue;
+        }
+
+        internal static async global::System.Threading.Tasks.Task OnResponseHeadersAsync(
+            global::Ollama.AutoSDKClientOptions clientOptions,
+            global::Ollama.AutoSDKRequestOptions? requestOptions,
+            global::System.Net.Http.HttpResponseMessage response,
+            global::System.Threading.CancellationToken cancellationToken)
+        {
+            if (requestOptions?.OnResponseHeadersAsync is { } requestCallback)
+            {
+                await requestCallback(response, cancellationToken).ConfigureAwait(false);
+            }
+
+            if (clientOptions.OnResponseHeadersAsync is { } clientCallback)
+            {
+                await clientCallback(response, cancellationToken).ConfigureAwait(false);
+            }
         }
 
         internal static bool GetReadResponseAsString(
