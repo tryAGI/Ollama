@@ -532,9 +532,9 @@ namespace Ollama
                 var cap = 64;
                 for (var i = 0; i < path.Length; i++)
                 {
-                    if (path[i] != null && path[i]!.Length > cap)
+                    if (path[i] is { } name && name.Length > cap)
                     {
-                        cap = path[i]!.Length;
+                        cap = name.Length;
                     }
                 }
 
