@@ -118,7 +118,7 @@ Tests in `src/tests/Ollama.IntegrationTests/Examples` are the single source of t
 
 - `src/libs/Ollama/openapi.yaml` - OpenAPI specification source
 - `src/libs/Ollama/generate.sh` - Code generation script
-- `src/libs/Ollama/Ollama.csproj` - Main library project with multi-targeting
+- `src/libs/Ollama/Ollama.csproj` - Main library project
 - `src/Directory.Build.props` - Shared build configuration
 
 ## Dependencies
@@ -126,7 +126,6 @@ Tests in `src/tests/Ollama.IntegrationTests/Examples` are the single source of t
 Key runtime dependencies:
 - `System.Text.Json` (9.0.8) - JSON serialization
 - `CSharpToJsonSchema` (3.10.1) - Tool definition source generator
-- `PolySharp` (1.15.0) - Polyfills for older frameworks
 
 Test dependencies:
 - MSTest for test framework

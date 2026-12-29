@@ -4,7 +4,7 @@ This file provides guidance to Codex (Codex.ai/code) when working with code in t
 
 ## Project Overview
 
-This is a fully generated C# SDK for the Ollama API, built using OpenAPI specifications. The core library targets multiple frameworks (netstandard2.0, net4.6.2, net8.0, net9.0) and emphasizes modern .NET features including nullability, trimming, and NativeAOT support.
+This is a fully generated C# SDK for the Ollama API, built using OpenAPI specifications. The core library targets `net10.0` and emphasizes modern .NET features including nullability, trimming, and NativeAOT support.
 
 ## Build and Test Commands
 
@@ -106,7 +106,7 @@ See `src/tests/Ollama.IntegrationTests/WeatherTools.cs` for complete example.
 
 - `src/libs/Ollama/openapi.yaml` - OpenAPI specification source
 - `src/libs/Ollama/generate.sh` - Code generation script
-- `src/libs/Ollama/Ollama.csproj` - Main library project with multi-targeting
+- `src/libs/Ollama/Ollama.csproj` - Main library project
 - `src/Directory.Build.props` - Shared build configuration
 
 ## Dependencies
@@ -114,7 +114,6 @@ See `src/tests/Ollama.IntegrationTests/WeatherTools.cs` for complete example.
 Key runtime dependencies:
 - `System.Text.Json` (9.0.8) - JSON serialization
 - `CSharpToJsonSchema` (3.10.1) - Tool definition source generator
-- `PolySharp` (1.15.0) - Polyfills for older frameworks
 
 Test dependencies:
 - MSTest for test framework
